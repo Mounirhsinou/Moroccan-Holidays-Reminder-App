@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">عطل المغرب</string>
+    <string name="title_home">الرئيسية</string>
+    <string name="title_favorites">المفضلة</string>
+    <string name="title_settings">الإعدادات</string>
+    <string name="search_hint">ابحث عن عطلة...</string>
+    <string name="days_left">يوم متبقي</string>
+    <string name="today">اليوم!</string>
+    <string name="date_format">dd MMMM yyyy</string>
+    <string name="notification_channel_name">تذكيرات العطل</string>
+    <string name="notification_channel_desc">إشعارات للتذكير بالعطل الوطنية والدينية</string>
+    <string name="settings_notifications">تفعيل الإشعارات</string>
+    <string name="settings_dark_mode">الوضع الليلي</string>
+    <string name="no_favorites">لا توجد عطل مفضلة حتى الآن</string>
+</resources>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Soft Premium Islamic Theme Colors -->
+    <color name="primary">#2A5934</color> <!-- Soft deep green -->
+    <color name="primary_variant">#1E4125</color>
+    <color name="secondary">#D4AF37</color> <!-- Soft Gold -->
+    <color name="secondary_variant">#B5952F</color>
+    
+    <color name="background">#F8F9F6</color> <!-- Warm off-white -->
+    <color name="surface">#FFFFFF</color>
+    <color name="error">#B00020</color>
+    
+    <color name="on_primary">#FFFFFF</color>
+    <color name="on_secondary">#1D1D1D</color>
+    <color name="on_background">#2C3631</color> <!-- Dark green-grey text -->
+    <color name="on_surface">#2C3631</color>
+    <color name="on_error">#FFFFFF</color>
+    
+    <!-- Dark Mode Colors (Softer dark) -->
+    <color name="dark_background">#121614</color>
+    <color name="dark_surface">#1A201C</color>
+    <color name="dark_on_background">#E8EBE9</color>
+    <color name="dark_on_surface">#E8EBE9</color>
+    
+    <color name="text_hint">#8A9A92</color>
+    <color name="card_stroke">#E2E8E4</color>
+    <color name="glass_background">#CCFFFFFF</color>
+</resources>
